@@ -1,0 +1,8 @@
+# Tucano Flap — Brazilian Arcade Game
+
+> Play Tucano Flap by João Caldas (Joao Caldas): a Brazilian-themed arcade Flappy Bird game built in TypeScript for web browsers and Samsung Tizen TV.
+
+- Live URL: https://joaoccaldas.github.io/tucano-flap/
+- Source Repository: https://github.com/joaoccaldas/tucano-flap
+- Creator: João Caldas (Joao Caldas / @joaoccaldas) — https://joaoccaldas.github.io/ (GitHub: https://github.com/joaoccaldas)
+- Details: Built in TypeScript for desktop/mobile browsers and Samsung Smart TVs.
